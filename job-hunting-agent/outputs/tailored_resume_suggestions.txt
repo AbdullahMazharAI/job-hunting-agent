@@ -1,0 +1,13 @@
+Tailored Resume Suggestions
+===========================
+
+- Add/improve experience related to python
+- Add/improve experience related to machine learning
+- Add/improve experience related to sql
+- Add/improve experience related to api
+- Add/improve experience related to git
+
+Skills to improve:
+- sql
+- api
+- git

@@ -1,0 +1,24 @@
+# Reflection
+
+## What I Built
+I built a file-driven job-hunting agent using Python.
+
+## Features
+- File reading
+- Skill matching
+- Resume suggestions
+- Interview question generation
+- Application tracker
+- Reminder system
+
+## Challenges
+- Handling file structure
+- Matching skills correctly
+
+## Improvements
+- Better output formatting
+- Added reminders
+
+## Future Work
+- Streamlit UI
+- LLM integration

@@ -1,0 +1,24 @@
+Interview Questions
+===================
+
+Technical:
+- Explain python
+- How have you used python?
+- Explain machine learning
+- How have you used machine learning?
+- Explain sql
+- How have you used sql?
+- Explain api
+- How have you used api?
+- Explain git
+- How have you used git?
+
+HR Questions:
+- Tell me about yourself
+- Why should we hire you?
+
+From KB:
+- Explain: --- kb.txt ---
+- Explain: Machine learning basics
+- Explain: OOP concepts
+- Explain: Database design

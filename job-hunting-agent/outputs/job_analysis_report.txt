@@ -1,0 +1,8 @@
+Job Analysis Report
+===================
+
+- python
+- machine learning
+- sql
+- api
+- git

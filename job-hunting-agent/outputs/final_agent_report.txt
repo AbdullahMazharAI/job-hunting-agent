@@ -1,0 +1,71 @@
+
+CareerPrep Job-Hunting Agent Report
+Generated: 2026-05-05 17:35:06.602361
+
+Job Analysis Report
+===================
+
+- python
+- machine learning
+- sql
+- api
+- git
+
+Skill Gap Report
+================
+
+Match Score: 40.0%
+
+Matched Skills:
+- python
+- machine learning
+
+Missing Skills:
+- sql
+- api
+- git
+
+Tailored Resume Suggestions
+===========================
+
+- Add/improve experience related to python
+- Add/improve experience related to machine learning
+- Add/improve experience related to sql
+- Add/improve experience related to api
+- Add/improve experience related to git
+
+Skills to improve:
+- sql
+- api
+- git
+
+Interview Questions
+===================
+
+Technical:
+- Explain python
+- How have you used python?
+- Explain machine learning
+- How have you used machine learning?
+- Explain sql
+- How have you used sql?
+- Explain api
+- How have you used api?
+- Explain git
+- How have you used git?
+
+HR Questions:
+- Tell me about yourself
+- Why should we hire you?
+
+From KB:
+- Explain: --- kb.txt ---
+- Explain: Machine learning basics
+- Explain: OOP concepts
+- Explain: Database design
+
+Application Reminders
+=====================
+
+- APP-001: Apply to Sample Company
+
